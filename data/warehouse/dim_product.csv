@@ -1,0 +1,121 @@
+product_key,product_id,track_title,artist,genre,unit_price,duration_sec
+1,1,Velvet Ghosts,Static Bloom,Electronic,0.98,97
+2,2,Midnight Echoes,Echo Harbor,Hip-Hop,0.81,357
+3,3,Hollow Ghosts,Marrow,Afrobeats,1.14,268
+4,4,Paper Shadows,The Cedar Sessions,Pop,0.47,207
+5,5,Velvet Letters,The Midnight Owls,R&B,1.35,242
+6,6,Velvet Rivers,The Cedar Sessions,Rock,0.77,232
+7,7,Silent Horizons,Velvet Circuit,Electronic,1.4,200
+8,8,Hollow Summers,Neon Cathedral,Rock,0.48,347
+9,9,Crimson Hearts,Glass Antelope,Country,1.23,235
+10,10,Crimson Ghosts,Velvet Circuit,R&B,1.43,364
+11,11,Crimson Hearts,Glass Antelope,Latin,0.89,184
+12,12,Crimson Horizons,The Midnight Owls,Classical,0.32,146
+13,13,Broken Machines,Velvet Circuit,Jazz,0.7,270
+14,14,Silent Letters,Glass Antelope,R&B,1.58,187
+15,15,Distant Dreams,The Paper Tigers,Hip-Hop,1.51,290
+16,16,Fading Machines,The Midnight Owls,Country,0.56,359
+17,17,Paper Ghosts,Dj Solace,Jazz,0.9,125
+18,18,Distant Rivers,Nova Sahel,Afrobeats,0.69,380
+19,19,Golden Letters,Glass Antelope,Hip-Hop,1.6,196
+20,20,Crimson Machines,Glass Antelope,Jazz,0.79,323
+21,21,Broken Horizons,Luna Drift,Rock,1.26,310
+22,22,Midnight Rivers,Nova Sahel,Rock,0.64,244
+23,23,Neon Ghosts,Glass Antelope,Afrobeats,1.42,325
+24,24,Golden Machines,The Paper Tigers,Electronic,1.71,135
+25,25,Midnight Rivers,Dj Solace,Country,0.34,137
+26,26,Midnight Highways,Echo Harbor,R&B,0.64,321
+27,27,Electric Hearts,Glass Antelope,Pop,1.59,338
+28,28,Broken Echoes,Kwame & The Kings,Afrobeats,1.75,185
+29,29,Fading Highways,Echo Harbor,Afrobeats,1.66,211
+30,30,Velvet Letters,Kwame & The Kings,Jazz,1.08,164
+31,31,Golden Lanterns,The Cedar Sessions,Country,0.75,244
+32,32,Crimson Summers,Saint Clare,Electronic,1.62,222
+33,33,Neon Letters,The Paper Tigers,Electronic,0.42,359
+34,34,Fading Highways,Echo Harbor,Jazz,1.27,232
+35,35,Electric Machines,Neon Cathedral,Jazz,1.26,234
+36,36,Velvet Hearts,Dj Solace,Rock,1.75,147
+37,37,Paper Lanterns,Velvet Circuit,Pop,1.08,206
+38,38,Paper Summers,Dj Solace,Afrobeats,0.8,169
+39,39,Midnight Echoes,Luna Drift,Country,0.59,290
+40,40,Fading Dreams,Low Orbit,R&B,0.67,196
+41,41,Crimson Highways,The Cedar Sessions,Electronic,0.88,260
+42,42,Fading Echoes,Neon Cathedral,Latin,0.68,196
+43,43,Distant Dreams,Velvet Circuit,Hip-Hop,1.25,180
+44,44,Neon Dreams,Dj Solace,Pop,1.17,174
+45,45,Electric Horizons,Nova Sahel,Hip-Hop,1.7,125
+46,46,Fading Echoes,Kwame & The Kings,Hip-Hop,1.03,380
+47,47,Paper Lanterns,The Midnight Owls,Electronic,1.33,163
+48,48,Fading Horizons,The Cedar Sessions,Jazz,0.58,273
+49,49,Hollow Echoes,Amara Vale,Rock,1.1,229
+50,50,Distant Echoes,Luna Drift,R&B,1.62,281
+51,51,Fading Rivers,Static Bloom,R&B,1.09,377
+52,52,Neon Highways,Neon Cathedral,Classical,0.44,117
+53,53,Golden Dreams,The Cedar Sessions,Hip-Hop,0.59,293
+54,54,Fading Shadows,Dj Solace,Jazz,0.85,244
+55,55,Distant Horizons,Low Orbit,Hip-Hop,1.5,380
+56,56,Velvet Lanterns,The Paper Tigers,Pop,1.09,250
+57,57,Crimson Rivers,Velvet Circuit,Hip-Hop,1.1,364
+58,58,Electric Echoes,Neon Cathedral,Afrobeats,1.45,329
+59,59,Midnight Machines,Marrow,Rock,1.06,368
+60,60,Velvet Summers,Glass Antelope,Classical,0.92,260
+61,61,Silent Letters,Glass Antelope,Jazz,1.74,244
+62,62,Broken Shadows,Kwame & The Kings,Pop,1.79,248
+63,63,Velvet Hearts,Kwame & The Kings,Jazz,0.44,174
+64,64,Hollow Dreams,The Paper Tigers,Electronic,1.52,299
+65,65,Midnight Lanterns,The Cedar Sessions,Classical,0.56,143
+66,66,Fading Shadows,Amara Vale,R&B,1.47,266
+67,67,Neon Rivers,The Midnight Owls,Electronic,1.25,122
+68,68,Crimson Shadows,Nova Sahel,Rock,1.05,120
+69,69,Paper Shadows,Amara Vale,Latin,0.63,296
+70,70,Paper Shadows,Marrow,Pop,0.69,317
+71,71,Electric Horizons,The Cedar Sessions,Electronic,0.89,363
+72,72,Neon Summers,Neon Cathedral,Hip-Hop,1.31,273
+73,73,Distant Hearts,Luna Drift,Jazz,1.78,321
+74,74,Silent Dreams,Kwame & The Kings,R&B,1.44,152
+75,75,Hollow Machines,The Midnight Owls,Jazz,0.81,251
+76,76,Silent Lanterns,Static Bloom,Electronic,1.12,375
+77,77,Electric Lanterns,Marrow,Pop,1.17,117
+78,78,Silent Lanterns,Dj Solace,Jazz,1.0,129
+79,79,Distant Summers,The Midnight Owls,Hip-Hop,0.74,292
+80,80,Fading Rivers,The Cedar Sessions,Classical,1.6,190
+81,81,Crimson Lanterns,Dj Solace,Pop,0.67,265
+82,82,Golden Summers,Glass Antelope,R&B,1.24,351
+83,83,Broken Letters,The Paper Tigers,Pop,0.64,296
+84,84,Neon Echoes,Saint Clare,Electronic,0.66,254
+85,85,Crimson Machines,Kwame & The Kings,Electronic,1.17,198
+86,86,Fading Echoes,Saint Clare,Rock,1.79,169
+87,87,Electric Summers,Neon Cathedral,Hip-Hop,0.58,169
+88,88,Neon Letters,Low Orbit,Jazz,1.42,235
+89,89,Electric Machines,The Paper Tigers,Pop,1.21,213
+90,90,Midnight Lanterns,Kwame & The Kings,Country,1.05,286
+91,91,Paper Machines,Static Bloom,Rock,0.64,102
+92,92,Silent Lanterns,Static Bloom,Electronic,0.4,319
+93,93,Velvet Horizons,Saint Clare,Electronic,0.91,289
+94,94,Fading Shadows,Dj Solace,Latin,1.08,116
+95,95,Crimson Letters,Marrow,Pop,1.07,120
+96,96,Broken Ghosts,Luna Drift,Afrobeats,0.93,122
+97,97,Paper Highways,Amara Vale,Afrobeats,1.38,374
+98,98,Paper Hearts,Low Orbit,Rock,1.19,198
+99,99,Velvet Lanterns,Neon Cathedral,Rock,0.44,280
+100,100,Fading Echoes,Marrow,Rock,1.13,182
+101,101,Distant Machines,Kwame & The Kings,Rock,0.57,309
+102,102,Paper Ghosts,Neon Cathedral,Rock,1.65,96
+103,103,Paper Horizons,The Midnight Owls,Country,1.21,206
+104,104,Neon Horizons,The Midnight Owls,Hip-Hop,0.67,380
+105,105,Electric Machines,Glass Antelope,Pop,0.36,247
+106,106,Midnight Letters,Luna Drift,Rock,1.31,185
+107,107,Velvet Hearts,Echo Harbor,Hip-Hop,0.78,129
+108,108,Midnight Ghosts,Kwame & The Kings,Country,0.48,263
+109,109,Fading Dreams,Neon Cathedral,Pop,1.16,365
+110,110,Fading Shadows,Saint Clare,Jazz,1.21,364
+111,111,Electric Shadows,The Cedar Sessions,Country,1.04,214
+112,112,Golden Rivers,Low Orbit,Pop,1.24,201
+113,113,Neon Hearts,Glass Antelope,Classical,1.14,100
+114,114,Broken Rivers,Echo Harbor,Jazz,1.06,98
+115,115,Neon Lanterns,Luna Drift,Pop,0.59,340
+116,116,Distant Machines,Kwame & The Kings,Country,1.24,369
+117,117,Neon Lanterns,Echo Harbor,Pop,1.15,379
+118,118,Distant Summers,Amara Vale,R&B,1.75,110
+119,119,Crimson Machines,Luna Drift,R&B,1.19,252
+120,120,Golden Ghosts,Amara Vale,Afrobeats,1.05,326

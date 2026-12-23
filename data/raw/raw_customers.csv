@@ -1,0 +1,421 @@
+customer_id,first_name,last_name,email,country,age,plan_type,signup_date
+146,william,Johnson,william.Johnson146@example.com,canada,25,FREE,2023/03/18
+335,joseph,  martinez ,joseph.martinez335@example.com,canada,70,Free,2023/09/28
+176,karen,mueller,karen.mueller176@example.com,Germany,30,Free,09/03/2023
+370,Elizabeth,  adeyemi ,Elizabeth.adeyemi370@example.com,USA,41,PREMIUM,01/12/2023
+279,JAMES,williams,james.williams279@example.com,United States,69,free,2023/07/22
+74,chidi,ROSSI,chidi.rossi74@example.com,Germany,64,Premium,2024/04/18
+133,william,tanaka,william.tanaka133@example.com,United States,30,family,06/09/2024
+138,susan,SMITH,susan.smith138@example.com,Japan,58,free,21-Sep-2024
+31,Elizabeth,adeyemi,Elizabeth.adeyemi31@example.com,CA,58,family,2025-03-26
+73,chidi,kone,chidi.kone73@example.com,Nigeria,23,free,2025-04-13
+71,fatima,rodriguez,fatima.rodriguez71@example.com,canada,57,family,2024-08-13
+95,MATEO,martinez,mateo.martinez95@example.com,usa,35,FREE,2024/10/26
+369,richard,kone,richard.kone369@example.com,germany,63,FREE,2025-04-21
+91,mateo,martinez,mateo.martinez91@example.com,Canada,39,Premium,2023/12/01
+327,Thomas,mueller,Thomas.mueller327@example.com,usa,34,family,11/10/2023
+57,  linda ,tanaka,linda.tanaka57@example.com,JP,27,Premium,2024/08/06
+10,Robert,SILVA,Robert.silva10@example.com,U.S.A.,26,family,2024-05-20
+248,hiroshi,  williams ,hiroshi.williams248@example.com,Japan,47,FREE,2025/03/25
+197,amara,nguyen,,nigeria,58,family,2024/07/23
+232,Thomas,garcia,Thomas.garcia232@example.com,Japan,30,family,07/19/2024
+193,joseph,adeyemi,joseph.adeyemi193@example.com,U.S.A.,58,free,08-Jun-2023
+240,Elizabeth,Johnson,Elizabeth.Johnson240@example.com,canada,52,Free,10/09/2023
+348,joseph,miller,joseph.miller348@example.com,Japan,56,Family,03-Jan-2025
+229,JOSEPH,ADEYEMI,joseph.adeyemi229@example.com,Brazil,25,family,2024/02/05
+56,karen,rossi,karen.rossi56@example.com,Brazil,70,Family,2025/03/04
+354,sofia,nguyen,sofia.nguyen354@example.com,USA,19,FREE,2025-04-07
+57,  linda ,tanaka,linda.tanaka57@example.com,JP,27,Premium,2024/08/06
+298,  jessica ,  brown ,jessica.brown298@example.com,United Kingdom,50,FREE,2023/11/12
+272,JOHN,JOHNSON,John.Johnson272@example.com,nigeria,63,family,2023/08/26
+80,charles,kone,,JP,67,FREE,2023/08/28
+330,  karen ,Johnson,karen.Johnson330@example.com,USA,23,Family,2024-11-08
+117,hiroshi,brown,hiroshi.brown117@example.com,Germany,35,Free,2023/09/07
+209,patricia,BROWN,patricia.brown209@example.com,brazil,68,family,06/20/2024
+195,linda,rossi,linda.rossi195@example.com,uk,62,PREMIUM,2023-08-11
+338,patricia,jones,patricia.jones338@example.com,canada,53,family,2024-12-13
+185,  barbara ,andersen,barbara.andersen185@example.com,JP,63,Family,08/15/2023
+219,barbara,rossi,barbara.rossi219@example.com,USA,40,premium,06-Apr-2023
+40,CHIDI,WILLIAMS,chidi.williams40@example.com,UK,30,Family,18-Oct-2023
+169,KWAME,Johnson,kwame.Johnson169@example.com,BR,65,free,2024/08/20
+263,patricia,smith,patricia.smith263@example.com,canada,38,FREE,12/25/2024
+76,sarah,nguyen,sarah.nguyen76@example.com,U.S.A.,23,Premium,04/06/2023
+77,Thomas,rodriguez,Thomas.rodriguez77@example.com,UK,25,FREE,2024/03/01
+43,chidi,silva,chidi.silva43@example.com,japan,62,Family,26-Jul-2024
+34,barbara,martinez,barbara.martinez34@example.com,CA,33,family,04/20/2025
+114,fatima,rodriguez,fatima.rodriguez114@example.com,JP,27,PREMIUM,24-Oct-2023
+376,MEI,RODRIGUEZ,mei.rodriguez376@example.com,CA,56,free,05/29/2025
+149,WILLIAM,RODRIGUEZ,william.rodriguez149@example.com,brazil,47,FREE,2024/12/21
+295,sarah,WILLIAMS,sarah.williams295@example.com,Japan,26,PREMIUM,2023/12/13
+368,fatima,mueller,fatima.mueller368@example.com,Germany,66,Family,2023-02-16
+16,richard,adeyemi,richard.adeyemi16@example.com,UK,17,Free,2024/03/24
+79,  hiroshi ,jones,hiroshi.jones79@example.com,germany,40,premium,2024/04/02
+318,chidi,jones,chidi.jones318@example.com,uk,42,premium,2025-01-08
+1,amara,brown,amara.brown1@example.com,Canada,59,free,26-Jan-2023
+20,linda,williams,linda.williams20@example.com,germany,21,Family,2024-03-29
+400,richard,mueller,richard.mueller400@example.com,United States,51,PREMIUM,2023-07-25
+279,JAMES,williams,james.williams279@example.com,United States,69,free,2023/07/22
+281,SOFIA,  jones ,sofia.jones281@example.com,JP,51,family,02/05/2023
+278,JAMES,Johnson,james.Johnson278@example.com,NG,56,Free,04/30/2025
+78,hiroshi,williams,hiroshi.williams78@example.com,Germany,16,Family,2023/10/10
+83,amara,khan,amara.khan83@example.com,UK,34,Free,2025-06-12
+357,sarah,Johnson,sarah.Johnson357@example.com,japan,56,premium,14-Jan-2023
+105,susan,tanaka,susan.tanaka105@example.com,japan,62,PREMIUM,2023/08/22
+26,john,rossi,John.rossi26@example.com,nigeria,31,Premium,07-Aug-2023
+380,mary,davis,mary.davis380@example.com,United Kingdom,18,family,2025/02/18
+173,linda,martinez,linda.martinez173@example.com,JP,38,Premium,28-Feb-2025
+367,MATEO,RODRIGUEZ,mateo.rodriguez367@example.com,NG,17,Free,2024/02/22
+267,mateo,  jones ,mateo.jones267@example.com,BR,36,Free,2023-07-03
+43,chidi,silva,chidi.silva43@example.com,japan,62,Family,26-Jul-2024
+174,patricia,mueller,patricia.mueller174@example.com,NG,65,Free,2024/11/23
+371,michael,nguyen,michael.nguyen371@example.com,UK,32,free,10/23/2024
+125,chidi,andersen,chidi.andersen125@example.com,U.S.A.,40,FREE,23-Feb-2023
+363,mary,  okafor ,mary.okafor363@example.com,germany,17,Family,2024-01-26
+297,barbara,smith,barbara.smith297@example.com,BR,28,Free,2024-03-13
+273,John,  mueller ,John.mueller273@example.com,Canada,32,PREMIUM,2024-08-04
+23,MARY,mueller,mary.mueller23@example.com,Germany,27,family,05/03/2024
+47,hiroshi,mueller,,nigeria,40,premium,2024/01/25
+285,charles,KONE,charles.kone285@example.com,Brazil,63,PREMIUM,12/30/2023
+94,mei,adeyemi,mei.adeyemi94@example.com,brazil,51,Family,04/21/2023
+330,  karen ,Johnson,karen.Johnson330@example.com,USA,23,Family,2024-11-08
+267,mateo,  jones ,mateo.jones267@example.com,BR,36,Free,2023-07-03
+58,sofia,andersen,sofia.andersen58@example.com,Germany,21,premium,19-Dec-2024
+362,elizabeth,miller,Elizabeth.miller362@example.com,,58,premium,2025/02/09
+25,LINDA,rodriguez,linda.rodriguez25@example.com,uk,64,Free,02/10/2024
+18,linda,khan,linda.khan18@example.com,U.S.A.,38,Free,2025/04/06
+67,jennifer,rossi,,japan,46,Family,03/18/2023
+132,hiroshi,rodriguez,hiroshi.rodriguez132@example.com,germany,61,FREE,2023/02/23
+32,karen,jones,karen.jones32@example.com,canada,17,family,08/31/2023
+85,thomas,nguyen,Thomas.nguyen85@example.com,United States,40,FREE,08/02/2024
+290,linda,mueller,linda.mueller290@example.com,uk,-1,free,04/14/2025
+372,hiroshi,  rossi ,hiroshi.rossi372@example.com,United States,28,FREE,2024-04-17
+334,MATEO,brown,mateo.brown334@example.com,United States,20,premium,2025/05/05
+154,susan,silva,susan.silva154@example.com,Germany,26,Premium,2025-06-08
+247,ngozi,adeyemi,ngozi.adeyemi247@example.com,USA,70,PREMIUM,2024/04/10
+205,william,khan,william.khan205@example.com,nigeria,62,free,2025/01/10
+211,  sarah ,khan,sarah.khan211@example.com,United States,43,Free,2023-02-27
+6,amara,adeyemi,amara.adeyemi6@example.com,United Kingdom,59,premium,16-Jun-2023
+46,ngozi,miller,ngozi.miller46@example.com,germany,19,free,2023/03/07
+282,michael,silva,michael.silva282@example.com,nigeria,66,family,2023-09-13
+34,barbara,martinez,barbara.martinez34@example.com,CA,33,family,04/20/2025
+362,elizabeth,miller,Elizabeth.miller362@example.com,,58,premium,2025/02/09
+266,sofia,mueller,sofia.mueller266@example.com,,70,family,2024-11-21
+17,ngozi,Johnson,ngozi.Johnson17@example.com,Nigeria,31,Family,2023-08-23
+389,mei,JONES,mei.jones389@example.com,brazil,66,FREE,2024-09-12
+249,charles,KHAN,charles.khan249@example.com,usa,56,FREE,18-Mar-2025
+303,  mei ,andersen,mei.andersen303@example.com,United States,51,Family,22-Sep-2023
+4,barbara,adeyemi,barbara.adeyemi4@example.com,japan,40,PREMIUM,10-Sep-2024
+19,MARY,kone,mary.kone19@example.com,U.S.A.,28,Family,15-Jan-2025
+394,  karen ,rodriguez,karen.rodriguez394@example.com,Japan,51,Premium,2024/11/27
+61,david,brown,david.brown61@example.com,JP,53,Free,01/30/2025
+204,james,rodriguez,james.rodriguez204@example.com,CA,40,PREMIUM,2024/07/20
+155,hiroshi,williams,hiroshi.williams155@example.com,germany,56,FREE,09/14/2023
+64,HIROSHI,khan,hiroshi.khan64@example.com,United States,59,Premium,2023-04-27
+111,jennifer,ADEYEMI,jennifer.adeyemi111@example.com,Brazil,19,Free,16-Nov-2023
+312,barbara,garcia,barbara.garcia312@example.com,United States,40,premium,07-May-2025
+313,hiroshi,davis,hiroshi.davis313@example.com,United Kingdom,48,free,10/24/2024
+127,  Elizabeth ,  rossi ,Elizabeth.rossi127@example.com,Germany,58,FREE,21-Jan-2024
+324,james,TANAKA,james.tanaka324@example.com,canada,26,family,10/08/2023
+347,NGOZI,brown,ngozi.brown347@example.com,Japan,55,premium,02/16/2023
+383,omar,khan,omar.khan383@example.com,Canada,30,FREE,2024-09-10
+27,karen,silva,karen.silva27@example.com,U.S.A.,24,FREE,09-Jan-2023
+8,  mei ,Johnson,mei.Johnson8@example.com,United States,52,family,04-Apr-2025
+200,mary,rodriguez,mary.rodriguez200@example.com,CA,53,PREMIUM,2024-01-22
+392,Elizabeth,andersen,Elizabeth.andersen392@example.com,USA,-1,family,2025/06/16
+109,  omar ,  nguyen ,omar.nguyen109@example.com,,33,free,2025-05-15
+102,JOSEPH,silva,joseph.silva102@example.com,Germany,57,family,2023-08-15
+359,sarah,rodriguez,sarah.rodriguez359@example.com,,45,PREMIUM,05/14/2023
+30,sarah,smith,sarah.smith30@example.com,Canada,69,free,2023-04-25
+141,amara,GARCIA,amara.garcia141@example.com,japan,28,Premium,04/10/2025
+393,amara,miller,amara.miller393@example.com,U.S.A.,57,PREMIUM,05-Dec-2024
+119,michael,garcia,michael.garcia119@example.com,BR,65,Family,09/08/2024
+115,John,kone,John.kone115@example.com,japan,36,family,2025-06-01
+299,joseph,Johnson,joseph.Johnson299@example.com,UK,52,Free,2023/09/27
+269,david,williams,,CA,66,Family,2024/07/20
+142,THOMAS,kone,Thomas.kone142@example.com,BR,38,Premium,2025/04/14
+156,charles,MUELLER,charles.mueller156@example.com,brazil,52,Premium,06/07/2023
+374,charles,mueller,charles.mueller374@example.com,,31,Premium,09-Jan-2024
+311,Thomas,kone,Thomas.kone311@example.com,UK,54,PREMIUM,2024-10-12
+212,sofia,silva,sofia.silva212@example.com,Brazil,18,free,02/13/2023
+153,Robert,okafor,Robert.okafor153@example.com,Germany,69,FREE,2024-10-19
+291,JENNIFER,  andersen ,jennifer.andersen291@example.com,U.S.A.,25,PREMIUM,11/22/2023
+110,jennifer,jones,jennifer.jones110@example.com,BR,21,PREMIUM,2024/08/02
+181,amara,rodriguez,,Nigeria,52,family,01/05/2025
+194,linda,MILLER,linda.miller194@example.com,japan,61,Family,2023-03-10
+158,omar,kone,omar.kone158@example.com,usa,42,PREMIUM,2023/11/01
+182,mei,NGUYEN,mei.nguyen182@example.com,U.S.A.,24,family,11-Jun-2024
+84,  fatima ,brown,fatima.brown84@example.com,USA,66,premium,03/30/2024
+178,mateo,williams,mateo.williams178@example.com,usa,27,free,10/29/2024
+166,Robert,  okafor ,Robert.okafor166@example.com,Canada,48,family,2025/04/03
+75,sarah,jones,sarah.jones75@example.com,JP,56,free,2023/10/22
+210,JOSEPH,mueller,joseph.mueller210@example.com,United States,70,family,09/07/2023
+120,chidi,  mueller ,chidi.mueller120@example.com,BR,44,Premium,20-Oct-2024
+223,jessica,okafor,jessica.okafor223@example.com,uk,56,family,2023/07/01
+250,joseph,tanaka,joseph.tanaka250@example.com,Canada,35,PREMIUM,2023/01/01
+239,sarah,silva,sarah.silva239@example.com,JP,69,premium,2024/10/30
+333,  barbara ,NGUYEN,,JP,60,Free,10/30/2023
+378,BARBARA,kone,barbara.kone378@example.com,Germany,41,FREE,17-Aug-2023
+351,william,kone,william.kone351@example.com,Canada,54,PREMIUM,18-Dec-2023
+379,FATIMA,silva,fatima.silva379@example.com,Brazil,58,PREMIUM,2023/05/24
+326,  fatima ,SILVA,fatima.silva326@example.com,BR,30,family,2023-07-15
+339,fatima,ADEYEMI,fatima.adeyemi339@example.com,Canada,47,Premium,2024-09-18
+37,barbara,  nguyen ,barbara.nguyen37@example.com,U.S.A.,35,Premium,13-Mar-2023
+140,fatima,mueller,fatima.mueller140@example.com,nigeria,68,Family,22-Jan-2025
+352,ngozi,rossi,ngozi.rossi352@example.com,brazil,59,FREE,10/09/2024
+177,chidi,jones,chidi.jones177@example.com,JP,28,free,01/06/2023
+226,linda,rodriguez,linda.rodriguez226@example.com,NG,54,family,11/05/2024
+302,fatima,tanaka,fatima.tanaka302@example.com,CA,43,FREE,06/27/2023
+60,  jessica ,rossi,jessica.rossi60@example.com,germany,60,premium,27-Jun-2024
+112,WILLIAM,tanaka,william.tanaka112@example.com,japan,29,Premium,2024/11/08
+332,thomas,andersen,Thomas.andersen332@example.com,U.S.A.,54,premium,01-May-2023
+199,sarah,  nguyen ,sarah.nguyen199@example.com,United Kingdom,57,premium,03/02/2024
+7,jennifer,tanaka,jennifer.tanaka7@example.com,BR,30,premium,24-Jan-2024
+306,JENNIFER,rodriguez,jennifer.rodriguez306@example.com,NG,37,Premium,02/17/2024
+292,jennifer,WILLIAMS,jennifer.williams292@example.com,United Kingdom,60,free,21-Apr-2025
+159,  hiroshi ,okafor,hiroshi.okafor159@example.com,Canada,48,Premium,21-Jan-2025
+151,OMAR,adeyemi,omar.adeyemi151@example.com,CA,31,PREMIUM,06/04/2024
+11,karen,tanaka,karen.tanaka11@example.com,USA,23,PREMIUM,25-Jun-2024
+221,JESSICA,  williams ,jessica.williams221@example.com,BR,55,family,05-Jan-2024
+104,richard,andersen,richard.andersen104@example.com,brazil,66,premium,27-Jun-2024
+82,John,khan,John.khan82@example.com,NG,70,PREMIUM,11-Mar-2025
+391,omar,khan,omar.khan391@example.com,Brazil,24,Free,2025/03/19
+366,kwame,JONES,kwame.jones366@example.com,usa,19,premium,2023/01/25
+168,chidi,brown,chidi.brown168@example.com,,46,premium,02-Mar-2024
+395,Elizabeth,MUELLER,Elizabeth.mueller395@example.com,U.S.A.,44,family,2023/12/19
+238,jessica,martinez,jessica.martinez238@example.com,japan,38,family,05/24/2023
+245,Robert,nguyen,Robert.nguyen245@example.com,Canada,24,family,02-Mar-2023
+397,John,rodriguez,John.rodriguez397@example.com,usa,41,free,16-Aug-2023
+133,william,tanaka,william.tanaka133@example.com,United States,30,family,06/09/2024
+90,chidi,jones,chidi.jones90@example.com,BR,66,Free,2024-10-05
+224,william,KONE,william.kone224@example.com,CA,50,Family,2024-01-09
+164,barbara,rossi,barbara.rossi164@example.com,japan,33,FREE,2023-10-23
+196,linda,martinez,linda.martinez196@example.com,Germany,35,FREE,06/16/2025
+148,charles,jones,charles.jones148@example.com,BR,23,Free,26-Jun-2024
+3,  omar ,SMITH,omar.smith3@example.com,Nigeria,29,Free,02/16/2025
+93,hiroshi,rossi,hiroshi.rossi93@example.com,USA,23,family,2024-01-10
+70,John,andersen,John.andersen70@example.com,brazil,21,free,2023/02/10
+228,AMARA,andersen,amara.andersen228@example.com,Nigeria,43,premium,2023/02/15
+124,mary,  davis ,mary.davis124@example.com,Germany,26,PREMIUM,2024/12/25
+97,  mary ,adeyemi,mary.adeyemi97@example.com,UK,22,PREMIUM,2023/08/11
+144,  omar ,WILLIAMS,omar.williams144@example.com,brazil,27,Premium,2025/01/14
+322,jessica,MILLER,jessica.miller322@example.com,NG,42,premium,2024-05-27
+390,SOFIA,andersen,sofia.andersen390@example.com,BR,42,premium,2024-07-06
+98,mary,KONE,mary.kone98@example.com,japan,29,PREMIUM,10/10/2023
+353,Thomas,rossi,Thomas.rossi353@example.com,nigeria,53,Premium,11-Dec-2024
+69,omar,martinez,omar.martinez69@example.com,japan,60,Family,01-Sep-2024
+24,patricia,mueller,patricia.mueller24@example.com,Japan,52,PREMIUM,2023-09-10
+38,  sarah ,jones,sarah.jones38@example.com,NG,27,free,2023/07/16
+145,Elizabeth,tanaka,Elizabeth.tanaka145@example.com,japan,18,family,2024/09/09
+123,david,andersen,david.andersen123@example.com,japan,69,FREE,05/02/2024
+230,  mateo ,WILLIAMS,mateo.williams230@example.com,Nigeria,29,Family,04/29/2023
+203,JOSEPH,brown,joseph.brown203@example.com,Nigeria,39,FREE,2025/04/02
+183,linda,tanaka,linda.tanaka183@example.com,uk,-1,free,10-Feb-2025
+68,John,DAVIS,John.davis68@example.com,germany,25,FREE,09/28/2023
+343,  richard ,davis,richard.davis343@example.com,Brazil,70,free,2023/03/22
+210,JOSEPH,mueller,joseph.mueller210@example.com,United States,70,family,09/07/2023
+246,jessica,jones,jessica.jones246@example.com,NG,56,Premium,14-Aug-2024
+251,william,WILLIAMS,william.williams251@example.com,BR,60,Free,01/16/2024
+336,patricia,Johnson,patricia.Johnson336@example.com,canada,44,PREMIUM,01/10/2023
+254,  fatima ,jones,fatima.jones254@example.com,,57,FREE,10/18/2024
+126,DAVID,williams,david.williams126@example.com,uk,60,Free,08/19/2024
+147,John,  davis ,John.davis147@example.com,Brazil,25,Free,08-Mar-2025
+325,  amara ,NGUYEN,amara.nguyen325@example.com,,50,PREMIUM,2024/02/18
+87,barbara,MUELLER,barbara.mueller87@example.com,japan,28,family,2023/11/03
+355,Elizabeth,RODRIGUEZ,Elizabeth.rodriguez355@example.com,uk,50,premium,2023-05-30
+220,charles,silva,charles.silva220@example.com,United Kingdom,47,Premium,2023/06/23
+235,karen,kone,karen.kone235@example.com,nigeria,45,Premium,2024/09/17
+356,  kwame ,rossi,kwame.rossi356@example.com,uk,19,PREMIUM,02/03/2024
+361,thomas,  williams ,Thomas.williams361@example.com,germany,38,PREMIUM,03/16/2025
+276,  mei ,andersen,mei.andersen276@example.com,Nigeria,61,Premium,02/11/2023
+321,barbara,davis,barbara.davis321@example.com,Nigeria,53,Free,01-Feb-2025
+184,chidi,brown,chidi.brown184@example.com,Germany,61,Premium,21-Apr-2024
+275,DAVID,nguyen,david.nguyen275@example.com,CA,45,Premium,04-May-2023
+328,sofia,jones,sofia.jones328@example.com,CA,67,FREE,2023/12/17
+288,mary,  smith ,mary.smith288@example.com,Germany,20,Free,06/01/2023
+300,chidi,adeyemi,chidi.adeyemi300@example.com,Brazil,19,Family,2025/04/07
+130,mary,nguyen,mary.nguyen130@example.com,brazil,63,Family,01/09/2024
+39,Elizabeth,martinez,Elizabeth.martinez39@example.com,brazil,45,FREE,2023/08/04
+12,patricia,martinez,patricia.martinez12@example.com,United Kingdom,64,Premium,03/21/2024
+287,james,silva,james.silva287@example.com,brazil,24,PREMIUM,2024-05-04
+186,fatima,  rossi ,fatima.rossi186@example.com,brazil,21,Free,04/01/2025
+256,david,jones,david.jones256@example.com,UK,54,free,11-Sep-2023
+113,  chidi ,mueller,,NG,-1,FREE,13-May-2024
+180,Elizabeth,  tanaka ,Elizabeth.tanaka180@example.com,Canada,45,Family,2024/10/18
+259,sarah,garcia,sarah.garcia259@example.com,,-1,family,2025/02/20
+308,ROBERT,martinez,Robert.martinez308@example.com,Nigeria,42,family,2025/01/31
+286,CHARLES,mueller,charles.mueller286@example.com,JP,27,premium,05/26/2023
+396,omar,okafor,omar.okafor396@example.com,,21,Free,2025-03-31
+118,THOMAS,BROWN,Thomas.brown118@example.com,nigeria,68,Premium,06/27/2024
+388,jennifer,okafor,jennifer.okafor388@example.com,NG,17,family,2024-04-09
+399,karen,  garcia ,karen.garcia399@example.com,,26,family,2024-11-21
+94,mei,adeyemi,mei.adeyemi94@example.com,brazil,51,Family,04/21/2023
+305,charles,brown,charles.brown305@example.com,nigeria,32,free,15-Mar-2025
+234,charles,brown,charles.brown234@example.com,CA,32,PREMIUM,03/29/2025
+382,  richard ,kone,richard.kone382@example.com,NG,30,Family,2024-01-10
+262,  kwame ,davis,kwame.davis262@example.com,Japan,55,FREE,03/01/2023
+165,patricia,KONE,patricia.kone165@example.com,nigeria,28,free,18-Jan-2024
+365,michael,miller,michael.miller365@example.com,CA,60,Free,2025/06/04
+137,susan,andersen,susan.andersen137@example.com,JP,17,Premium,2024-04-13
+198,Robert,martinez,Robert.martinez198@example.com,JP,30,free,01/21/2024
+233,richard,smith,richard.smith233@example.com,Japan,61,Free,01/25/2025
+116,Elizabeth,  brown ,Elizabeth.brown116@example.com,canada,55,family,2024-02-19
+121,CHARLES,Johnson,charles.Johnson121@example.com,japan,39,Free,2023-12-27
+225,ngozi,MILLER,ngozi.miller225@example.com,United States,66,Premium,24-Mar-2024
+341,jessica,adeyemi,jessica.adeyemi341@example.com,germany,55,Family,2024/11/10
+284,fatima,mueller,fatima.mueller284@example.com,UK,68,premium,08/27/2023
+128,MICHAEL,okafor,michael.okafor128@example.com,Canada,34,free,2025/02/23
+232,Thomas,garcia,Thomas.garcia232@example.com,Japan,30,family,07/19/2024
+108,  charles ,silva,charles.silva108@example.com,UK,38,premium,08/06/2023
+315,susan,kone,susan.kone315@example.com,CA,59,free,22-May-2025
+134,MARY,kone,mary.kone134@example.com,United States,17,PREMIUM,29-May-2024
+281,SOFIA,  jones ,sofia.jones281@example.com,JP,51,family,02/05/2023
+45,joseph,  williams ,joseph.williams45@example.com,Nigeria,50,FREE,31-Dec-2024
+387,joseph,andersen,joseph.andersen387@example.com,Japan,66,Premium,2024/04/27
+66,elizabeth,MUELLER,Elizabeth.mueller66@example.com,U.S.A.,29,premium,2024-09-27
+86,linda,tanaka,linda.tanaka86@example.com,USA,45,Family,15-Oct-2024
+243,HIROSHI,  andersen ,hiroshi.andersen243@example.com,Canada,68,Premium,2024/10/09
+187,MARY,rossi,mary.rossi187@example.com,Canada,70,Family,06/01/2024
+160,joseph,davis,joseph.davis160@example.com,NG,42,PREMIUM,2023-05-25
+13,mei,silva,mei.silva13@example.com,canada,65,Family,09/15/2024
+36,SUSAN,andersen,susan.andersen36@example.com,Brazil,18,premium,2024-06-07
+29,john,nguyen,,Nigeria,56,family,29-Apr-2025
+171,  hiroshi ,Johnson,hiroshi.Johnson171@example.com,germany,58,Family,12/23/2024
+143,patricia,adeyemi,patricia.adeyemi143@example.com,NG,27,Premium,2024/03/23
+337,mei,okafor,mei.okafor337@example.com,japan,40,FREE,2023-07-07
+319,david,davis,david.davis319@example.com,nigeria,70,Premium,2024/12/03
+222,DAVID,  andersen ,david.andersen222@example.com,Japan,57,premium,25-Jan-2024
+96,richard,tanaka,richard.tanaka96@example.com,Canada,57,Premium,2024/01/15
+52,linda,jones,linda.jones52@example.com,CA,32,Free,2024-04-29
+241,charles,BROWN,charles.brown241@example.com,usa,44,premium,02-Oct-2023
+317,amara,martinez,amara.martinez317@example.com,UK,67,PREMIUM,07/12/2023
+323,david,  nguyen ,david.nguyen323@example.com,canada,47,free,2024/08/06
+179,mei,kone,mei.kone179@example.com,uk,16,PREMIUM,2025/03/17
+42,sofia,brown,sofia.brown42@example.com,Germany,51,Family,2025/03/08
+95,MATEO,martinez,mateo.martinez95@example.com,usa,35,FREE,2024/10/26
+207,james,MILLER,james.miller207@example.com,brazil,55,family,2024/06/01
+283,william,garcia,william.garcia283@example.com,USA,65,PREMIUM,27-Jan-2023
+255,mateo,  nguyen ,mateo.nguyen255@example.com,United States,24,family,2024/09/22
+350,  ngozi ,mueller,ngozi.mueller350@example.com,brazil,36,premium,06/27/2023
+5,charles,  miller ,,UK,21,Family,2024-12-22
+257,hiroshi,martinez,hiroshi.martinez257@example.com,uk,66,Free,07/30/2023
+377,mei,mueller,mei.mueller377@example.com,CA,51,FREE,2024/08/15
+101,james,  garcia ,james.garcia101@example.com,Japan,63,Free,2023-09-29
+227,sarah,Johnson,sarah.Johnson227@example.com,germany,21,FREE,20-Mar-2025
+85,thomas,nguyen,Thomas.nguyen85@example.com,United States,40,FREE,08/02/2024
+214,chidi,rossi,chidi.rossi214@example.com,Canada,60,free,2023/12/06
+172,mateo,rossi,mateo.rossi172@example.com,BR,32,Premium,17-Dec-2023
+99,linda,jones,linda.jones99@example.com,germany,29,free,03/16/2025
+293,  mary ,kone,mary.kone293@example.com,Japan,40,premium,2024/03/24
+216,jessica,davis,jessica.davis216@example.com,Brazil,21,Free,2023/12/31
+62,MEI,MILLER,mei.miller62@example.com,,50,Premium,10/31/2023
+48,jessica,davis,jessica.davis48@example.com,NG,59,FREE,2023/10/07
+33,omar,davis,omar.davis33@example.com,U.S.A.,18,Family,10/01/2023
+268,charles,adeyemi,charles.adeyemi268@example.com,Germany,41,Premium,2023-05-03
+201,elizabeth,smith,Elizabeth.smith201@example.com,U.S.A.,64,premium,08/05/2023
+375,mei,adeyemi,mei.adeyemi375@example.com,japan,65,Free,18-May-2023
+28,william,martinez,william.martinez28@example.com,CA,70,free,09/11/2024
+127,  Elizabeth ,  rossi ,Elizabeth.rossi127@example.com,Germany,58,FREE,21-Jan-2024
+231,david,williams,david.williams231@example.com,,37,premium,2023-11-04
+261,Thomas,MILLER,Thomas.miller261@example.com,NG,64,family,04/07/2025
+289,david,martinez,david.martinez289@example.com,Japan,47,PREMIUM,11/27/2023
+163,ELIZABETH,ROSSI,Elizabeth.rossi163@example.com,United Kingdom,64,premium,2023-01-09
+358,FATIMA,MILLER,fatima.miller358@example.com,United States,27,Premium,2023/10/29
+139,  richard ,khan,richard.khan139@example.com,United Kingdom,38,Free,2023/02/14
+63,  ngozi ,jones,ngozi.jones63@example.com,USA,46,Premium,2024/10/15
+136,james,RODRIGUEZ,james.rodriguez136@example.com,brazil,23,premium,08/09/2023
+129,chidi,okafor,chidi.okafor129@example.com,Canada,69,Family,06/16/2025
+9,sofia,  tanaka ,sofia.tanaka9@example.com,germany,63,premium,27-May-2023
+65,John,davis,John.davis65@example.com,brazil,49,family,2023/05/02
+301,charles,davis,charles.davis301@example.com,usa,49,Free,02-May-2024
+15,Robert,khan,Robert.khan15@example.com,brazil,29,Premium,07/16/2024
+157,amara,  miller ,amara.miller157@example.com,USA,56,premium,2025/02/24
+41,  karen ,WILLIAMS,karen.williams41@example.com,Brazil,60,free,2024/04/11
+398,fatima,garcia,fatima.garcia398@example.com,CA,67,premium,2024/10/17
+342,HIROSHI,khan,hiroshi.khan342@example.com,JP,37,family,06/09/2025
+217,JOHN,RODRIGUEZ,John.rodriguez217@example.com,BR,40,Premium,2023/06/07
+280,jennifer,mueller,jennifer.mueller280@example.com,NG,27,Family,2024/03/19
+381,jessica,tanaka,jessica.tanaka381@example.com,Nigeria,49,FREE,2023-02-17
+237,susan,andersen,susan.andersen237@example.com,JP,60,FREE,2023/05/22
+208,james,smith,james.smith208@example.com,,68,FREE,26-Jun-2024
+213,jennifer,okafor,jennifer.okafor213@example.com,NG,35,family,01/17/2023
+296,michael,miller,michael.miller296@example.com,uk,19,free,24-Feb-2024
+384,jennifer,adeyemi,jennifer.adeyemi384@example.com,Japan,62,FREE,2024-09-08
+252,james,miller,james.miller252@example.com,UK,-1,family,2024-05-03
+10,Robert,SILVA,Robert.silva10@example.com,U.S.A.,26,family,2024-05-20
+385,AMARA,nguyen,,Brazil,24,free,01/23/2023
+304,mateo,SMITH,mateo.smith304@example.com,Canada,53,Free,2025/03/16
+270,fatima,miller,fatima.miller270@example.com,,50,PREMIUM,01/20/2025
+202,richard,davis,richard.davis202@example.com,NG,57,Family,19-Jul-2024
+162,richard,silva,richard.silva162@example.com,nigeria,34,Family,04/13/2024
+44,sofia,garcia,sofia.garcia44@example.com,UK,33,Premium,2025/01/31
+218,joseph,ADEYEMI,joseph.adeyemi218@example.com,United States,44,Free,18-Feb-2025
+191,joseph,  kone ,joseph.kone191@example.com,germany,38,FREE,2024-01-20
+310,jennifer,miller,jennifer.miller310@example.com,UK,19,Family,06/15/2025
+260,thomas,MARTINEZ,Thomas.martinez260@example.com,NG,50,Free,2024/10/05
+106,Robert,khan,Robert.khan106@example.com,United States,63,PREMIUM,2023-03-10
+54,patricia,MARTINEZ,patricia.martinez54@example.com,Brazil,38,PREMIUM,2025-05-20
+2,james,williams,james.williams2@example.com,USA,61,Premium,08/12/2023
+50,david,miller,david.miller50@example.com,NG,69,free,10-Apr-2024
+81,JESSICA,Johnson,jessica.Johnson81@example.com,japan,-1,FREE,10-May-2023
+206,Thomas,JOHNSON,Thomas.Johnson206@example.com,usa,42,FREE,2025-05-09
+35,chidi,  rossi ,chidi.rossi35@example.com,United Kingdom,32,PREMIUM,2023-12-06
+264,barbara,jones,barbara.jones264@example.com,U.S.A.,17,Premium,06-Feb-2025
+92,MATEO,khan,mateo.khan92@example.com,Nigeria,45,family,05-Apr-2025
+340,AMARA,okafor,amara.okafor340@example.com,Nigeria,60,premium,01/13/2023
+53,fatima,GARCIA,fatima.garcia53@example.com,uk,40,premium,2023-11-15
+346,ngozi,tanaka,ngozi.tanaka346@example.com,,38,PREMIUM,2023-04-27
+265,ngozi,mueller,ngozi.mueller265@example.com,Germany,47,Free,2024-10-04
+242,elizabeth,Johnson,Elizabeth.Johnson242@example.com,United States,23,PREMIUM,05-Apr-2024
+14,james,BROWN,james.brown14@example.com,UK,21,FREE,07-Jan-2024
+316,Thomas,adeyemi,Thomas.adeyemi316@example.com,U.S.A.,37,Premium,28-Jul-2024
+89,  mateo ,andersen,mateo.andersen89@example.com,uk,30,Premium,2025/02/02
+274,david,tanaka,david.tanaka274@example.com,CA,65,Family,10/06/2023
+167,karen,MARTINEZ,karen.martinez167@example.com,Germany,61,PREMIUM,30-Aug-2024
+329,michael,smith,michael.smith329@example.com,BR,40,free,08/26/2024
+73,chidi,kone,chidi.kone73@example.com,Nigeria,23,free,2025-04-13
+135,omar,jones,omar.jones135@example.com,JP,24,Free,2023-05-21
+307,sofia,ADEYEMI,sofia.adeyemi307@example.com,uk,69,premium,21-Jan-2023
+211,  sarah ,khan,sarah.khan211@example.com,United States,43,Free,2023-02-27
+320,patricia,khan,patricia.khan320@example.com,germany,27,premium,12-May-2023
+244,karen,rossi,karen.rossi244@example.com,uk,33,Free,22-Jun-2023
+55,james,nguyen,james.nguyen55@example.com,nigeria,69,Premium,2025/04/22
+364,jessica,Johnson,jessica.Johnson364@example.com,United States,26,Free,10/31/2023
+51,barbara,DAVIS,barbara.davis51@example.com,BR,17,FREE,2024-10-27
+175,barbara,tanaka,barbara.tanaka175@example.com,CA,50,Free,02-Nov-2024
+190,mateo,khan,mateo.khan190@example.com,Canada,62,family,02-Feb-2023
+377,mei,mueller,mei.mueller377@example.com,CA,51,FREE,2024/08/15
+188,John,silva,John.silva188@example.com,Germany,52,free,2024-04-01
+170,charles,brown,charles.brown170@example.com,Japan,60,Family,2023-07-15
+59,ngozi,khan,ngozi.khan59@example.com,USA,30,PREMIUM,2024/10/23
+49,karen,ROSSI,karen.rossi49@example.com,USA,43,family,2023/01/28
+345,amara,tanaka,amara.tanaka345@example.com,UK,37,PREMIUM,16-Dec-2023
+236,  mateo ,ANDERSEN,mateo.andersen236@example.com,Nigeria,35,family,2024-08-27
+253,  ngozi ,jones,ngozi.jones253@example.com,United States,22,family,2024-05-04
+22,ngozi,rossi,ngozi.rossi22@example.com,uk,19,free,2024/11/08
+314,  jessica ,jones,jessica.jones314@example.com,USA,54,Premium,10/24/2024
+161,mateo,mueller,mateo.mueller161@example.com,canada,48,Free,08-Jan-2025
+277,WILLIAM,garcia,william.garcia277@example.com,germany,31,Free,2023/02/01
+192,kwame,davis,kwame.davis192@example.com,uk,62,premium,2025-05-04
+386,jennifer,rodriguez,jennifer.rodriguez386@example.com,Brazil,62,premium,2023/07/04
+294,jennifer,  tanaka ,jennifer.tanaka294@example.com,Nigeria,22,Free,2023-03-17
+344,patricia,  kone ,patricia.kone344@example.com,USA,66,premium,2024-02-27
+258,linda,khan,linda.khan258@example.com,USA,36,PREMIUM,2024-10-15
+309,kwame,KHAN,kwame.khan309@example.com,Germany,20,free,16-Feb-2025
+150,sofia,tanaka,sofia.tanaka150@example.com,United States,34,FREE,31-Mar-2023
+131,sofia,miller,sofia.miller131@example.com,uk,48,FREE,2024/01/12
+152,joseph,rossi,joseph.rossi152@example.com,NG,62,Free,2023-05-13
+360,  karen ,johnson,karen.Johnson360@example.com,Brazil,20,FREE,03-Mar-2025
+100,  william ,jones,william.jones100@example.com,U.S.A.,17,PREMIUM,14-May-2023
+373,chidi,davis,chidi.davis373@example.com,CA,44,FREE,13-Apr-2023
+88,charles,adeyemi,charles.adeyemi88@example.com,,69,free,11-Aug-2024
+331,ngozi,jones,ngozi.jones331@example.com,U.S.A.,33,Free,2023-07-30
+215,  patricia ,nguyen,patricia.nguyen215@example.com,brazil,41,Family,2023-08-26
+122,karen,andersen,karen.andersen122@example.com,germany,63,premium,2024/06/03
+386,jennifer,rodriguez,jennifer.rodriguez386@example.com,Brazil,62,premium,2023/07/04
+21,jessica,miller,jessica.miller21@example.com,canada,40,family,2025/06/04
+189,RICHARD,rodriguez,richard.rodriguez189@example.com,Brazil,43,Free,2025-04-16
+72,  amara ,khan,amara.khan72@example.com,Nigeria,22,Premium,2023/04/04
+107,chidi,  brown ,chidi.brown107@example.com,Japan,62,Free,25-Feb-2024
+271,JAMES,kone,james.kone271@example.com,Germany,42,Premium,19-May-2025
+349,joseph,mueller,joseph.mueller349@example.com,USA,19,FREE,05/31/2024
+103,susan,brown,susan.brown103@example.com,United States,25,PREMIUM,2024/05/17
